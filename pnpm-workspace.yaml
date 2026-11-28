@@ -11,10 +11,9 @@ catalog:
   "@cloudflare/vitest-plugin": ^1.4.0
   "@cloudflare/workers-types": ^5.20260929.1
   "@types/node": ^26.6.3
-  cdktn: ^0.24.0
-  cdktn-cli: ^0.24.0
-  # cdktn 0.24 peers on constructs ">=10.6.0 <10.8.0"; 0.25 widens it to ^10.6.0.
-  constructs: ~10.7.2
+  cdktn: ^0.25.1
+  cdktn-cli: ^0.25.1
+  constructs: ^10.8.1
   sst: ^4.17.1
   tsx: ^4.23.15
   typescript: ^7.0.2
@@ -38,21 +37,6 @@ overrides:
 
 minimumReleaseAge: 4320
 minimumReleaseAgeStrict: true
-minimumReleaseAgeExclude:
-  # First release with the browser toolset driver class
-  # (BetaAbstractBrowserToolset20260801). Drop once it is three days old.
-  - "@anthropic-ai/sdk@0.132.0"
-  # First release that peers on vitest 5, and the exact versions it pins.
-  # Drop all of these once they are three days old (2026-10-11 18:30 UTC).
-  - "@cloudflare/vitest-plugin@1.4.0"
-  - "wrangler@4.149.0"
-  - "miniflare@5.20261006.1-alpha"
-  - "workerd@1.20261006.1"
-  - "@cloudflare/workerd-darwin-64@1.20261006.1"
-  - "@cloudflare/workerd-darwin-arm64@1.20261006.1"
-  - "@cloudflare/workerd-linux-64@1.20261006.1"
-  - "@cloudflare/workerd-linux-arm64@1.20261006.1"
-  - "@cloudflare/workerd-windows-64@1.20261006.1"
 
 # mise owns the package-manager binary.
 pmOnFail: ignore
